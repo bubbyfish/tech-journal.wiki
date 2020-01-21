@@ -1,0 +1,1 @@
+[pfSense](https://www.pfsense.org/about-pfsense/) is an open source customized distribution of FreeBSD (which is an open source operating system) that is meant to be used as a virtual firewall and router. It has many features including anti-spoofing and captive portal guest access which I thought was interesting.
