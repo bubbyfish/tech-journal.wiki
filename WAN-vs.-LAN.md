@@ -1,2 +1,2 @@
-[WAN vs. LAN](https://www.diffen.com/difference/LAN_vs_WAN)  return
+[WAN vs. LAN](https://www.diffen.com/difference/LAN_vs_WAN)   
 WAN stands for Wide Area Network and is used to connect devices over a wide area as the name suggests. LAN stands for Local Area Network and connects devices that are nearby, usually by using the same switch/router. LANs can connect to WANs to connect to devices far away. In other words, WANs interconnect LANs.
