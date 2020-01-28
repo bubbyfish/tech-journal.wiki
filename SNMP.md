@@ -11,3 +11,5 @@ There are four basic components of SNMP:
 ****SNMP Manager****
 
 This is a separate device that communicates with the SNMP Agent implemented network devices. Important functions include querying agents, getting responses from agents, setting variables in agents, and acknowledging asynchronous events from agents.
+
+**fdsfds**
