@@ -22,4 +22,4 @@ The SNMP agent is a program that is packaged within the network element. When yo
 
 **Management Information Database**
 
-See [MIB](github.com/bubbyfish/tech-journal/wiki/MIBs) 
+See [MIBs](https://github.com/bubbyfish/tech-journal/wiki/MIBs) 
